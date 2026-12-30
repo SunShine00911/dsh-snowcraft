@@ -1,0 +1,80 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 420" role="img" aria-labelledby="snowcraft-title snowcraft-desc">
+  <title id="snowcraft-title">Snowcraft</title>
+  <desc id="snowcraft-desc">A snowball rolls across a snowy bank toward a three-layer snowman with a red scarf and twig arms under a full moon.</desc>
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#0b1428"/>
+      <stop offset="0.62" stop-color="#1d3966"/>
+      <stop offset="1" stop-color="#6f9bd0"/>
+    </linearGradient>
+    <linearGradient id="bank" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#ffffff"/>
+      <stop offset="1" stop-color="#d3e4f6"/>
+    </linearGradient>
+    <radialGradient id="ball" cx="0.35" cy="0.28" r="0.85">
+      <stop offset="0" stop-color="#ffffff"/>
+      <stop offset="0.55" stop-color="#eef6ff"/>
+      <stop offset="1" stop-color="#b7d2ec"/>
+    </radialGradient>
+    <radialGradient id="moon" cx="0.4" cy="0.35" r="0.75">
+      <stop offset="0" stop-color="#ffffff"/>
+      <stop offset="1" stop-color="#dce9ff"/>
+    </radialGradient>
+    <filter id="soft" x="-50%" y="-50%" width="200%" height="200%">
+      <feGaussianBlur stdDeviation="18"/>
+    </filter>
+  </defs>
+
+  <rect width="1200" height="420" fill="url(#sky)"/>
+  <circle cx="1012" cy="86" r="86" fill="#cfe2ff" opacity="0.18" filter="url(#soft)"/>
+  <circle cx="1012" cy="86" r="46" fill="url(#moon)"/>
+
+  <g fill="#ffffff">
+    <circle cx="118" cy="62" r="4" opacity="0.85"/>
+    <circle cx="292" cy="136" r="3" opacity="0.6"/>
+    <circle cx="384" cy="58" r="5" opacity="0.75"/>
+    <circle cx="470" cy="120" r="3" opacity="0.55"/>
+    <circle cx="566" cy="48" r="4" opacity="0.8"/>
+    <circle cx="640" cy="146" r="3" opacity="0.5"/>
+    <circle cx="722" cy="70" r="5" opacity="0.7"/>
+    <circle cx="792" cy="132" r="3" opacity="0.55"/>
+    <circle cx="884" cy="44" r="4" opacity="0.8"/>
+    <circle cx="1092" cy="156" r="4" opacity="0.6"/>
+    <circle cx="1150" cy="64" r="3" opacity="0.7"/>
+    <circle cx="206" cy="196" r="3" opacity="0.45"/>
+    <circle cx="676" cy="214" r="3" opacity="0.4"/>
+    <circle cx="1016" cy="204" r="4" opacity="0.5"/>
+  </g>
+
+  <path d="M0 332 C 170 300 310 348 470 336 C 640 323 780 356 940 336 C 1060 322 1130 332 1200 326 L 1200 420 L 0 420 Z" fill="url(#bank)"/>
+
+  <text x="64" y="94" fill="#ffffff" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="56" font-weight="700" letter-spacing="0.5">Snowcraft</text>
+  <text x="66" y="128" fill="#bcd3f0" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="17" letter-spacing="3">ROLL · STACK · THROW</text>
+
+  <path d="M96 352 C 240 322 360 330 508 352" fill="none" stroke="#ffffff" stroke-width="6" stroke-linecap="round" opacity="0.55" stroke-dasharray="2 18"/>
+  <g>
+    <ellipse cx="540" cy="357" rx="34" ry="8" fill="#5b7da6" opacity="0.35"/>
+    <circle cx="540" cy="322" r="34" fill="url(#ball)"/>
+    <path d="M520 310 q10 -8 22 -4" stroke="#ffffff" stroke-width="4" fill="none" opacity="0.8" stroke-linecap="round"/>
+  </g>
+
+  <g>
+    <ellipse cx="835" cy="362" rx="96" ry="14" fill="#5b7da6" opacity="0.35"/>
+    <circle cx="835" cy="304" r="64" fill="url(#ball)"/>
+    <circle cx="835" cy="222" r="47" fill="url(#ball)"/>
+    <circle cx="835" cy="156" r="35" fill="url(#ball)"/>
+    <path d="M790 226 L 730 190 M 748 200 L 734 214 M 752 202 L 766 184" fill="none" stroke="#5a3a22" stroke-width="6" stroke-linecap="round"/>
+    <path d="M880 224 L 942 186 M 922 196 L 938 210 M 918 198 L 904 180" fill="none" stroke="#5a3a22" stroke-width="6" stroke-linecap="round"/>
+    <circle cx="823" cy="150" r="4.5" fill="#1f2937"/>
+    <circle cx="847" cy="150" r="4.5" fill="#1f2937"/>
+    <path d="M835 156 L 878 166 L 835 169 Z" fill="#f59e0b"/>
+    <path d="M824 174 q11 8 22 0" fill="none" stroke="#1f2937" stroke-width="3" stroke-linecap="round"/>
+    <path d="M800 188 q35 16 70 0 l 3 14 q -38 16 -76 0 z" fill="#c0392b"/>
+    <path d="M866 198 l 12 40 l -16 3 l -8 -36 z" fill="#c0392b"/>
+    <path d="M804 191 q31 12 62 0" fill="none" stroke="#e8eef8" stroke-width="2" opacity="0.35"/>
+    <circle cx="835" cy="236" r="5" fill="#2b3444"/>
+    <circle cx="835" cy="262" r="5" fill="#2b3444"/>
+    <circle cx="835" cy="288" r="5" fill="#2b3444"/>
+    <circle cx="835" cy="314" r="5" fill="#2b3444"/>
+  </g>
+</svg>
